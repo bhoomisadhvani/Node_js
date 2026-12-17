@@ -3,23 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>student List</title>
+    <title>Document</title>
 </head>
 <body>
-
-    <h1>home page</h1>
-
-    <!-- js expression -->
-    <% %>
-
-    <!-- display value -->
-    <%= %>
-
-    <ul>
+    
+    <h1>home </h1>
+ <ul>
         <%studentList.forEach((s)=>{%>
             <li>
                 <%= s.id%>
                 <%= s.name%>
+
+                <a href="/edit/<%=s.id%>">edit</a>
+                <a href="/delete/<%=s.id%>">delete</a>
+
+
+                  
 
             </li>
 
@@ -27,7 +26,11 @@
     </ul>
     
 
-    <a href="/add">add student data</a>
+    <a href="/add">add student</a>
+
+
+
+
 
 
 </body>
